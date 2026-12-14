@@ -101,5 +101,7 @@ window.PHOTOS=[
 ["Mavis Staples", "mavis-staples", "Montclair Film", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:Mavis_Staples_2015.jpg"],
 ["Interpol", "interpol", "Secretaría de Cultura Ciudad de México from México", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:MX_TV_INTERPOL_CDMX_(30164465558).jpg"],
 ["Lily Allen", "lily-allen", "Justin Higuchi from Los Angeles, CA, USA", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:El_Rey_Theatre_-_Lily_Allen_04_25_2018_-4_(28125957447)_(cropped).jpg"],
-["21 Savage", "21-savage", "Ralph Arvesen from Round Mountain, Texas", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:21_Savage_2018.jpg"]
+["21 Savage", "21-savage", "Ralph Arvesen from Round Mountain, Texas", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:21_Savage_2018.jpg"],
+["underscores", "underscores", "jwx8", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Underscores_in_Los_Angeles,_15_April_2026_(cropped).jpg"],
+["Fred again..", "fred-again", "Raph_PH", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:FredAgainCPBowl100825-21_(cropped).jpg"]
 ];
