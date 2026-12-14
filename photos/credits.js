@@ -103,5 +103,17 @@ window.PHOTOS=[
 ["Lily Allen", "lily-allen", "Justin Higuchi from Los Angeles, CA, USA", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:El_Rey_Theatre_-_Lily_Allen_04_25_2018_-4_(28125957447)_(cropped).jpg"],
 ["21 Savage", "21-savage", "Ralph Arvesen from Round Mountain, Texas", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:21_Savage_2018.jpg"],
 ["underscores", "underscores", "jwx8", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:Underscores_in_Los_Angeles,_15_April_2026_(cropped).jpg"],
-["Fred again..", "fred-again", "Raph_PH", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:FredAgainCPBowl100825-21_(cropped).jpg"]
+["Fred again..", "fred-again", "Raph_PH", "CC BY 4.0", "https://creativecommons.org/licenses/by/4.0", "https://commons.wikimedia.org/wiki/File:FredAgainCPBowl100825-21_(cropped).jpg"],
+["Anthrax", "anthrax", "Sven Mandel", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Anthrax_-_2019214183507_2019-08-02_Wacken_-_0198_-_5DSR3696.jpg"],
+["Knocked Loose", "knocked-loose", "Ruralexpat", "CC0", "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "https://commons.wikimedia.org/wiki/File:Knocked_Loose_2024.jpg"],
+["Mastodon", "mastodon", "Adam Kliczek", "CC BY-SA 3.0", "https://creativecommons.org/licenses/by-sa/3.0", "https://commons.wikimedia.org/wiki/File:Ursynalia_2012,_Mastodon_12.jpg"],
+["Megadeth", "megadeth", "Justice for the Beholder of the Harvester of Blackened Straw", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Megadeth_at_the_O2_Arena,_London,_26_October_2025.jpg"],
+["Poppy", "poppy", "Justin Higuchi", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:Poppy_@_The_Wiltern_08_24_2023_(53407382618)_(cropped).jpg"],
+["Aerosmith", "aerosmith", "daigooliva, c32 and others (Flickr)", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Aerosmith_member.png"],
+["Bruce Springsteen", "bruce-springsteen", "Bryan Berlin", "CC BY-SA 4.0", "https://creativecommons.org/licenses/by-sa/4.0", "https://commons.wikimedia.org/wiki/File:Bruce_Springsteen_Springsteen-79_(cropped).jpg"],
+["Hayley Williams", "hayley-williams", "Riverparsons", "CC0", "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "https://commons.wikimedia.org/wiki/File:Hayley_Williams_Ego_Nite_Woburn_MA_(cropped).png"],
+["Charley Crockett", "charley-crockett", "Telecastersanonymous", "CC0", "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "https://commons.wikimedia.org/wiki/File:CharleyCrockettAthensGA2025.jpg"],
+["Cody Johnson", "cody-johnson", "Scotty Kay", "CC BY 3.0", "https://creativecommons.org/licenses/by/3.0", "https://commons.wikimedia.org/wiki/File:Cody_Johnson_in_2024.png"],
+["Willie Nelson", "willie-nelson", "Pamela Smith", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:Willie_Nelson,_Fort_Wayne,_Indiana_(June_27,_2018)_-_Pamela_Smith_19.jpg"],
+["Charlie Worsham", "charlie-worsham", "Lisa Gansky from New York, NY, USA", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "https://commons.wikimedia.org/wiki/File:Charlie_Worsham_-_Best_Buy_Theater.jpg"]
 ];
