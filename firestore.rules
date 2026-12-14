@@ -1,0 +1,54 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    // Ballots lock Feb 7, 2027 at 2:30 PM Eastern. Firebase's clock decides, not the player's phone.
+    function locked() { return request.time >= timestamp.value(1802028600000); }
+    function signedIn() { return request.auth != null; }
+    function mine(id) { return signedIn() && request.auth.uid == id; }
+    function host() { return signedIn() && exists(/databases/$(db)/documents/hosts/$(request.auth.uid)); }
+    function bot() { return signedIn() && exists(/databases/$(db)/documents/bots/$(request.auth.uid)); }
+    function okName(d) { return d.name is string && d.name.size() > 0 && d.name.size() <= 24; }
+    function okPicks(d) {
+      return okName(d) && d.picks is list && d.picks.size() >= 34 && d.picks.size() <= 60
+        && (d.tb == null || (d.tb is int && d.tb >= 0 && d.tb <= 11)) && d.at == request.time;
+    }
+
+    // Your draft. Nobody else can read it, not even the host.
+    match /players/{id} {
+      allow get: if mine(id);
+      allow create, update: if mine(id) && okPicks(request.resource.data)
+        && request.resource.data.keys().hasOnly(['name', 'picks', 'tb', 'nudged', 'lang', 'at']);
+    }
+    // Submitted ballots. Yours is always readable; everyone's opens at the lock, when changes stop.
+    match /ballots/{id} {
+      allow get: if mine(id) || (signedIn() && locked());
+      allow list: if signedIn() && locked();
+      allow create, update: if mine(id) && !locked() && okPicks(request.resource.data)
+        && request.resource.data.keys().hasOnly(['name', 'picks', 'tb', 'at'])
+        && getAfter(/databases/$(db)/documents/entries/$(id)).data.name == request.resource.data.name;
+      allow delete: if host();
+    }
+    // Who is in, without their picks.
+    match /entries/{id} {
+      allow read: if signedIn();
+      allow create, update: if mine(id) && !locked() && okName(request.resource.data)
+        && request.resource.data.keys().hasOnly(['name', 'n', 'at'])
+        && request.resource.data.n is int && request.resource.data.n >= 0 && request.resource.data.n <= 60
+        && request.resource.data.at == request.time
+        && existsAfter(/databases/$(db)/documents/ballots/$(id));
+      allow delete: if host();
+    }
+    // Winners: everyone reads, only hosts and the winner bot write, and only once ballots are locked.
+    match /game/results {
+      allow get: if signedIn();
+      allow create, update: if (host() || bot()) && locked() && request.resource.data.keys().hasOnly(['w', 'tb'])
+        && request.resource.data.w is map;
+    }
+    // The bot's own notes, so it never overrules a host. It tests itself on game/check before the show.
+    match /game/auto { allow get, create, update: if bot(); }
+    match /game/check { allow get, create, update: if bot(); }
+    // Hosts and bots are added by hand in the Firebase console.
+    match /hosts/{id} { allow get: if mine(id); }
+    match /bots/{id} { allow get: if mine(id); }
+  }
+}
