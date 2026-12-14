@@ -115,5 +115,9 @@ window.PHOTOS=[
 ["Charley Crockett", "charley-crockett", "Telecastersanonymous", "CC0", "http://creativecommons.org/publicdomain/zero/1.0/deed.en", "https://commons.wikimedia.org/wiki/File:CharleyCrockettAthensGA2025.jpg"],
 ["Cody Johnson", "cody-johnson", "Scotty Kay", "CC BY 3.0", "https://creativecommons.org/licenses/by/3.0", "https://commons.wikimedia.org/wiki/File:Cody_Johnson_in_2024.png"],
 ["Willie Nelson", "willie-nelson", "Pamela Smith", "CC BY 2.0", "https://creativecommons.org/licenses/by/2.0", "https://commons.wikimedia.org/wiki/File:Willie_Nelson,_Fort_Wayne,_Indiana_(June_27,_2018)_-_Pamela_Smith_19.jpg"],
-["Charlie Worsham", "charlie-worsham", "Lisa Gansky from New York, NY, USA", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "https://commons.wikimedia.org/wiki/File:Charlie_Worsham_-_Best_Buy_Theater.jpg"]
+["Charlie Worsham", "charlie-worsham", "Lisa Gansky from New York, NY, USA", "CC BY-SA 2.0", "https://creativecommons.org/licenses/by-sa/2.0", "https://commons.wikimedia.org/wiki/File:Charlie_Worsham_-_Best_Buy_Theater.jpg"],
+["Clifton Chenier", "clifton-chenier", "Bozotexino", "CC BY 3.0", "https://creativecommons.org/licenses/by/3.0", "https://commons.wikimedia.org/wiki/File:Chenier_brothers.jpg"],
+["Antal Dorati", "antal-dorati", "unknown photographer", "Public domain", "", "https://commons.wikimedia.org/wiki/File:Antal_Dorati_foto_1,_1959_-_collezione_Tino_Barindelli.tif"],
+["Ma Rainey", "ma-rainey", "unknown photographer", "Public domain", "", "https://commons.wikimedia.org/wiki/File:MaRainey.jpg"],
+["The Monkees", "the-monkees", "NBC Television", "Public domain", "", "https://commons.wikimedia.org/wiki/File:The_Monkees_1966.JPG"]
 ];
